@@ -1,0 +1,107 @@
+body {
+  background: #f7fbfa;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  background: #fff;
+  max-width: 700px;
+  margin: 32px auto;
+  border-radius: 10px;
+  padding: 32px 28px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #16917b;
+  margin-bottom: 12px;
+  font-size: 2em;
+  font-weight: 600;
+}
+
+.tax-note {
+  color: #555;
+  margin: 8px 0 14px 1px;
+  font-size: 1em;
+}
+
+button#add-item-btn {
+  background: #16917b;
+  color: #fff;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 7px;
+  font-size: 1em;
+  cursor: pointer;
+  margin-bottom: 16px;
+  display: block;
+}
+
+button#add-item-btn:hover {
+  background: #147160;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+thead th {
+  background: #d9f4ee;
+  color: #16917b;
+  font-weight: 600;
+  padding: 10px;
+  border-bottom: 2px solid #bdebe0;
+}
+
+td, th {
+  text-align: center;
+  padding: 10px 6px;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+input[type="text"], input[type="number"] {
+  width: 70px;
+  padding: 4px 7px;
+  border: 1px solid #d4d4d4;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+input[type="number"]::-webkit-inner-spin-button {
+  opacity: 1;
+}
+
+td:last-child {
+  padding: 0 7px;
+}
+
+.remove-btn {
+  color: #e12d35;
+  background: none;
+  border: none;
+  font-size: 1.2em;
+  cursor: pointer;
+}
+
+.totals {
+  text-align: right;
+  font-size: 1.1em;
+  margin-top: 12px;
+}
+
+.totals .grand-total {
+  margin-top: 8px;
+  font-weight: 600;
+  color: #c5262e;
+  font-size: 1.3em;
+  letter-spacing: 0.5px;
+}
